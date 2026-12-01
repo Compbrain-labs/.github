@@ -2,7 +2,7 @@
 
 **Causal Process Mining & Physics-Informed Operational Memory for Industrial Manufacturing.**
 
-We build auditable, on-premise operational memory systems unifying ERP/process logs, shopfloor troubleshooting rationale, and scoped physics-informed machine surrogates — engineered for European industrial privacy (`GDPR` / `BetrVG §87`).
+We build auditable, operational memory systems unifying ERP/process logs, shopfloor troubleshooting rationale, and scoped physics-informed machine surrogates — engineered for European industrial privacy.
 
 ### Published Research & Open Benchmarks
 
